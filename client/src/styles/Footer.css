@@ -1,0 +1,39 @@
+
+.footer {
+  padding: 45px 8%;
+  background: #0f172a;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer h2 {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.footer h2 span {
+  color: #60a5fa;
+}
+
+.footer p {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.copyright {
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .copyright {
+    text-align: left;
+  }
+}
