@@ -19,9 +19,9 @@ function Hero() {
           request directly to your printing shop.
         </p>
 
-        <button className="upload-btn">
+        <a href="#upload" className="hero-button">
           Upload Documents
-        </button>
+          </a>
 
         <small>
           No registration. No app installation.
