@@ -2,10 +2,14 @@ require("dotenv").config();
 
 const express = require("express");
 const connectDB = require("./config/db");
+const uploadRoutes = require("./routes/uploadRoutes");
 
 const app = express();
 
 app.use(express.json());
+
+// Upload routes
+app.use("/api/uploads", uploadRoutes);
 
 app.get("/", (req, res) => {
   res.send("Printora backend is running!");
